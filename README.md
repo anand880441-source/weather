@@ -3,8 +3,8 @@
 Two interactive weather applications built with HTML, CSS, JavaScript, and OpenWeather API.
 
 ## 🌐 Live Demos
-- **Simple Weather**: https://simple-weather-demo.netlify.app
-- **Weather Pro**: https://weather-pro-dashboard.netlify.app
+- **Simple Weather**: https://spino-weather.netlify.app/
+- **Weather Pro**: https://weatherprobyspino.netlify.app/
 
 ## 📋 Projects Overview
 
